@@ -35,10 +35,6 @@ def get_files_info(working_directory: str, directory: str = ".") -> str:
 
             return "\n".join(strings_items)
 
-            # return f'Success: "{directory}" is within the working directory'
-
-            
-        
     except Exception as e:
 
         return f"Error: {e}"
