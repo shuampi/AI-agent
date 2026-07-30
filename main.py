@@ -40,14 +40,13 @@ promp_tokens_used = model_chat.usage.prompt_tokens
 completion_tokens_used = model_chat.usage.completion_tokens
 
 def main():
-    
+
     if args.verbose is True:
         print(f"User prompt: {args.user_prompt}")
         print(f"Prompt tokens: {promp_tokens_used}")
         print(f"Response tokens: {completion_tokens_used}")
 
     print(model_response)
-
 
 
 
